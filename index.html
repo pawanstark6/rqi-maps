@@ -118,7 +118,7 @@ const OSRM='https://router.project-osrm.org/route/v1/driving/';
 
 /* ---------- map ---------- */
 const map=L.map('map',{zoomControl:false}).setView(KHARGHAR,14);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',{maxZoom:20,subdomains:'abcd',attribution:'© OpenStreetMap contributors © CARTO · Routing OSRM'}).addTo(map);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors · Routing OSRM'}).addTo(map);
 map.createPane('rqi').style.zIndex=410;map.createPane('route').style.zIndex=440;
 const canvas=L.canvas({pane:'rqi',padding:.5,tolerance:8});
 const rqiLayer=L.layerGroup().addTo(map),routeLayer=L.layerGroup().addTo(map),pinLayer=L.layerGroup().addTo(map);
